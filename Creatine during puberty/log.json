@@ -79,7 +79,7 @@
             "dosage_grams": 0,
             "time": "",
             "bodyweight_kg": 68.2,
-            "hang_seconds": null,
+            "hang_seconds": [0, 0, 0],
             "pulldown_reps": 24,
             "notes": "Forgot to do hangs"
         },
@@ -142,34 +142,181 @@
     ],
     "week_4": [
         {
-            "day": "Thursday",
+            "day": "Sunday",
             "dosage_grams": 5,
-            "time": "",
-            "bodyweight_kg": 70.6,
-            "hang_seconds": [12, 9, 8],
+            "time": "11:15",
+            "bodyweight_kg": 68.2,
+            "hang_seconds": [14, 14],
             "pulldown_reps": 22,
             "notes": ""
         }
     ],
     "week_5": [
         {
+            "day": "Monday",
+            "dosage_grams": 5,
+            "time": "7:55",
+            "bodyweight_kg": 69.5,
+            "hang_seconds": [10, 15, 13],
+            "pulldown_reps": 22,
+            "notes": ""
+        },
+        {
+            "day": "Tuesday",
+            "dosage_grams": 5,
+            "time": "",
+            "bodyweight_kg": 69.3,
+            "hang_seconds": [6, 7],
+            "pulldown_reps": 25,
+            "notes": ""
+        },
+        {
             "day": "Wednesday",
             "dosage_grams": 5,
             "time": "",
-            "bodyweight_kg": null,
+            "bodyweight_kg": 69.2,
             "hang_seconds": [6, 4],
-            "pulldown_reps": 23,
+            "pulldown_reps": 25,
+            "notes": ""
+        },
+        {
+            "day": "Sunday",
+            "dosage_grams": 5,
+            "time": "",
+            "bodyweight_kg": 70.6,
+            "hang_seconds": [14, 9, 12],
+            "pulldown_reps": 34,
             "notes": ""
         }
     ],
     "week_6": [
         {
+            "day": "Wednesday",
+            "dosage_grams": 5,
+            "time": "",
+            "bodyweight_kg": 70,
+            "hang_seconds": null,
+            "pulldown_reps": 26,
+            "notes": ""
+        },
+        {
             "day": "Saturday",
             "dosage_grams": 5,
-            "time": "11:56",
-            "bodyweight_kg": 71.6,
-            "hang_seconds": [12, 9, 7],
+            "time": "",
+            "bodyweight_kg": null,
+            "hang_seconds": null,
             "pulldown_reps": 25,
+            "notes": ""
+        },
+        {
+            "day": "Sunday",
+            "dosage_grams": 5,
+            "time": "11:48",
+            "bodyweight_kg": 70.9,
+            "hang_seconds": [16, 13, 12],
+            "pulldown_reps": 27,
+            "notes": "Last dose of the 4-week on phase"
+        }
+    ],
+    "week_7": [
+        {
+            "day": "Tuesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 70.1,
+            "hang_seconds": null,
+            "pulldown_reps": null,
+            "notes": "8-week off phase Oct 12 - Dec 6, back on creatine Mon Dec 7"
+        },
+        {
+            "day": "Wednesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": null,
+            "hang_seconds": [9, 9, 14],
+            "pulldown_reps": null,
+            "notes": ""
+        },
+        {
+            "day": "Sunday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 70.5,
+            "hang_seconds": [17, 11, 9],
+            "pulldown_reps": 22,
+            "notes": ""
+        }
+    ],
+    "week_8": [
+        {
+            "day": "Wednesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 71,
+            "hang_seconds": [19, 17, 10],
+            "pulldown_reps": 17,
+            "notes": ""
+        },
+        {
+            "day": "Saturday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 73.3,
+            "hang_seconds": [16, 15, 10],
+            "pulldown_reps": 19,
+            "notes": ""
+        }
+    ],
+    "week_9": [
+        {
+            "day": "Wednesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 74,
+            "hang_seconds": null,
+            "pulldown_reps": 18,
+            "notes": ""
+        }
+    ],
+    "week_10": [
+        {
+            "day": "Wednesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 73.3,
+            "hang_seconds": [12, 10, 10],
+            "pulldown_reps": 18,
+            "notes": ""
+        }
+    ],
+    "week_11": [
+        {
+            "day": "Thursday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 71.6,
+            "hang_seconds": [20, 13, 17],
+            "pulldown_reps": 24,
+            "notes": ""
+        }
+    ],
+    "week_12": [
+        {
+            "day": "Wednesday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 71.8,
+            "hang_seconds": [17, 15, 14],
+            "pulldown_reps": null,
+            "notes": ""
+        },
+        {
+            "day": "Sunday",
+            "dosage_grams": 0,
+            "time": "",
+            "bodyweight_kg": 72.8,
+            "hang_seconds": null,
+            "pulldown_reps": 28,
             "notes": ""
         }
     ]
